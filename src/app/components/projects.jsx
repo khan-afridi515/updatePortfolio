@@ -37,20 +37,23 @@ const PROJECTS = [
     tech: ["React Js", "Ant Design", "Node Js", "Express Js", "MongoDB"],
     live: "https://trustfe.com/",
   },
-  {
-    title: "Admin Dashboard",
-    desc: "Responsive admin dashboard with stats, charts, tables and listing management.",
-    image: "/admin dishboard.png",
-    tech: ["React Js", "Tailwind CSS"],
-    live: "https://gfpg-six.vercel.app/",
-  },
-  {
+
+    {
     title: "School Website",
     desc: " School Management SystemI developed a complete school management website, including its backend and an admin dashboard. The system is fully dynamic, allowing administrators to manage and update website content, information and data.",
     image: "/school.png",
     tech: ["Next Js", "Tailwind CSS", "Framer Motion", "Express js", "Node js", "Mongo db"],
     live: "https://gcmsghallanai.edu.pk"
   },
+
+  {
+    title: "Admin Dashboard",
+    desc: "Responsive admin dashboard with stats, charts, tables and listing management.",
+    image: "/admin dishboard.png",
+    tech: ["React Js", "Tailwind CSS"],
+    live: "https://gfpg-six.vercel.app/",
+  }
+
 ];
 
 /* ---------- animation variants ---------- */
