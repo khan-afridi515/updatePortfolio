@@ -45,11 +45,11 @@ const PROJECTS = [
     live: "https://gfpg-six.vercel.app/",
   },
   {
-    title: "Portfolio Website",
-    desc: "This portfolio, built with smooth animations, dark and light themes and a fully responsive layout.",
-    image: "/portfolio.png",
-    tech: ["Next Js", "Tailwind CSS", "Framer Motion"],
-    live: "https://update-portfolio-delta.vercel.app"
+    title: "School Website",
+    desc: " School Management SystemI developed a complete school management website, including its backend and an admin dashboard. The system is fully dynamic, allowing administrators to manage and update website content, information and data.",
+    image: "/school.png",
+    tech: ["Next Js", "Tailwind CSS", "Framer Motion", "Express js", "Node js", "Mongo db"],
+    live: "https://gcmsghallanai.edu.pk"
   },
 ];
 

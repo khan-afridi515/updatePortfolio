@@ -20,7 +20,7 @@ const LINKS = [
 const CONTACT = [
   { value: "uaziz9164@gmail.com", href: "mailto:uaziz9164@gmail.com", Icon: LuMail },
   { value: "+92 315 3121735", href: "tel:+923153121735", Icon: LuPhone },
-  { value: "Peshawar, Pakistan", href: null, Icon: LuMapPin },
+  { value: "Peshawer, Pakistan", href: null, Icon: LuMapPin },
 ];
 
 const SOCIALS = [

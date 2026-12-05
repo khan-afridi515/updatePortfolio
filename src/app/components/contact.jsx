@@ -12,7 +12,7 @@ const dmSans = DM_Sans({ subsets: ["latin"], weight: ["400", "500"] });
 const INFO = [
   { label: "Email", value: "uaziz9164@gmail.com", href: "mailto:uaziz9164@gmail.com", Icon: LuMail },
   { label: "Phone", value: "+92 315 3121735", href: "tel:+923153121735", Icon: LuPhone },
-  { label: "Location", value: "Peshawar, Pakistan", href: null, Icon: LuMapPin },
+  { label: "Location", value: "Peshawer, Pakistan", href: null, Icon: LuMapPin },
 ];
 
 const SOCIALS = [
@@ -141,7 +141,7 @@ export default function Contact() {
             })}
 
             {/* Socials */}
-            <motion.div variants={fromLeft} className="mt-2 flex gap-3">
+             <motion.div variants={fromLeft} className="mt-2 flex gap-3">
               {SOCIALS.map(({ label, href, Icon }) => (
                 <motion.a
                   key={label}
@@ -156,7 +156,7 @@ export default function Contact() {
                   <Icon aria-hidden />
                 </motion.a>
               ))}
-            </motion.div>
+            </motion.div> 
           </motion.div>
 
           {/* ---------- Right: form ---------- */}
