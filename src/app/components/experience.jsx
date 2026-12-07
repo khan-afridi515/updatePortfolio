@@ -47,7 +47,7 @@ const EXPERIENCE = [
     role: "Frontend Developer",
     company: "Encoder Bytes Pvt Ltd",
     date: "Oct 2023 – Mar 2024",
-    desc: "Built a professional medical company website for a client in Afghanistan, improving its design, functionality and SEO.",
+    desc: "Built the complete frontend of an e-commerce website, including product listings, product details, cart, and checkout.Integrated the frontend with backend REST APIs for products, orders, and user data, with loading and error handling. Delivered a responsive interface for desktop and mobile, on time and with full client satisfaction.",
     skills: ["React Js", "Tailwind CSS"],
   },
 ];
