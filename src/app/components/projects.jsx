@@ -43,7 +43,7 @@ const PROJECTS = [
     desc: " School Management SystemI developed a complete school management website, including its backend and an admin dashboard. The system is fully dynamic, allowing administrators to manage and update website content, information and data.",
     image: "/school.png",
     tech: ["Next Js", "Tailwind CSS", "Framer Motion", "Express js", "Node js", "Mongo db"],
-    live: "https://gcmsghallanai.edu.pk"
+    live: "https://gcms-school-website.vercel.app"
   },
 
   {
@@ -53,7 +53,6 @@ const PROJECTS = [
     tech: ["React Js", "Tailwind CSS"],
     live: "https://gfpg-six.vercel.app/",
   }
-
 ];
 
 /* ---------- animation variants ---------- */
